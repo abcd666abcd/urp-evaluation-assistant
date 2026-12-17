@@ -1,0 +1,20 @@
+# 敏感信息与本地状态，绝不入库
+*.log
+captcha.jpg
+*.cookie
+cookies.txt
+*_account*
+local-*.js
+*.local.user.js
+
+# 参考/私有资料（含个人或他人源码、对话记录）
+urp_pg_ref/
+*对话*
+*对话提取*.md
+*.user.js.bak
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
